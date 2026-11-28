@@ -1,0 +1,1 @@
+Microsoft.Web.WebView2 1.0.4314.35 (NuGet): lib\net462 assemblies and the per-architecture WebView2Loader.dll.

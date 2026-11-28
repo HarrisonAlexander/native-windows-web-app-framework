@@ -1,0 +1,5 @@
+# Runtime data (settings, secrets, log, WebView2 profile, scratch) created at launch
+/data/
+
+# Portable build output (build\Build-NativeApp.ps1)
+/dist/

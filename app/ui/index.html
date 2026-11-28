@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NativeApp</title>
+<link rel="icon" href="icon.ico">
+<link rel="stylesheet" href="app.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="bar">
+  <span class="brand">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect class="mark-bg" x="1" y="1" width="22" height="22" rx="6"/><path class="mark-fg" d="M7 18V6h2.6l5 7.6V6H17v12h-2.5l-5.1-7.7V18z"/></svg>
+    <span id="app-title">NativeApp</span>
+  </span>
+  <span id="conn" class="pill wait" role="status">connecting</span>
+  <button id="open-settings" class="btn ghost" type="button">Settings</button>
+  <button id="theme-toggle" class="btn ghost" type="button" aria-pressed="false">Light theme</button>
+  <button id="quit" class="btn ghost" type="button" title="Stop the app">Quit</button>
+</header>
+
+<div class="layout">
+  <aside id="actions" class="side" aria-label="Actions">
+    <h2>Actions</h2>
+    <div id="action-list"></div>
+  </aside>
+
+  <div class="center">
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="chat" aria-selected="true" type="button">Chat</button>
+      <button class="tab" role="tab" data-tab="jobs" aria-selected="false" type="button">Jobs <span id="jobs-badge" class="badge" hidden></span></button>
+    </nav>
+
+    <section id="view-chat" class="view" role="tabpanel">
+      <div id="chat-log" aria-live="polite">
+        <p id="chat-empty" class="empty">Ask anything. Replies come from the engine picked below<br>(Claude Code, Codex, or an API key - see Settings).</p>
+      </div>
+      <form id="composer" autocomplete="off">
+        <textarea id="chat-input" rows="2" placeholder="Message... (Enter to send, Shift+Enter for a new line)" aria-label="Message"></textarea>
+        <div class="composer-bar">
+          <select id="chat-engine" aria-label="AI engine"></select>
+          <span id="chat-status" class="hint"></span>
+          <button id="chat-clear" class="btn ghost" type="button">Clear</button>
+          <button id="chat-stop" class="btn" type="button" hidden>Stop</button>
+          <button id="chat-send" class="btn primary" type="submit">Send</button>
+        </div>
+      </form>
+    </section>
+
+    <main id="jobs" class="view" role="tabpanel" aria-live="polite" hidden>
+      <p id="jobs-empty" class="empty">Run an action on the left. Its output streams here.</p>
+    </main>
+  </div>
+
+  <aside id="system" class="side" aria-label="System">
+    <h2>This machine</h2>
+    <dl id="system-facts" class="facts"></dl>
+  </aside>
+</div>
+
+<dialog id="settings">
+  <form method="dialog" class="dialog-head">
+    <h2>Settings</h2>
+    <button class="btn ghost" value="close" aria-label="Close">&times;</button>
+  </form>
+  <h3>AI engines</h3>
+  <p class="hint">Claude Code and Codex use your own sign-in (run <code>claude</code> or <code>codex login</code> once in a terminal).
+    API keys are stored like secrets: encrypted, never shown again.</p>
+  <ul id="ai-engines" class="engine-list"></ul>
+  <button id="ai-refresh" class="btn ghost" type="button">Re-check engines</button>
+  <div id="ai-keys"></div>
+  <div id="settings-body"></div>
+  <h3>Secrets</h3>
+  <p class="hint">Stored encrypted for your Windows account (DPAPI). Values are never sent back to this page.</p>
+  <ul id="secret-list" class="secret-list"></ul>
+  <form id="secret-form" class="row" autocomplete="off">
+    <input id="secret-name" placeholder="name, e.g. api_key" pattern="[A-Za-z0-9_.\-]{1,64}" required>
+    <input id="secret-value" type="password" placeholder="value" autocomplete="new-password" required>
+    <button class="btn" type="submit">Save</button>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="app.js"></script>
+<script src="tabs.js"></script>
+<script src="jobs.js"></script>
+<script src="ai.js"></script>
+<script src="chat.js"></script>
+<script src="system.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>
