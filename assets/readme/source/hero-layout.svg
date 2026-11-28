@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+  <title id="title">Native Windows Web App Framework</title>
+  <desc id="desc">Composition source for hero.png: Banana-generated window art (hero-art.webp) with the title set in SVG on the left.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="510" rx="24"/></clipPath>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#111418" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#111418" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#111418" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="510" fill="#111418"/>
+    <image id="hero-art" href="hero-art.webp" xlink:href="hero-art.webp" x="60" y="0" width="1200" height="510" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="1200" height="510" fill="url(#fade)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="508.5" rx="23.5" fill="none" stroke="#2a313b" stroke-width="1.5"/>
+
+  <g id="title-block" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+    <g font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" letter-spacing="1.5">
+      <text x="72" y="128" fill="#5aa9ff">POWERSHELL 5.1 · WEBVIEW2 · HTML/CSS/JS</text>
+    </g>
+    <text x="69" y="208" font-size="56" font-weight="700" fill="#e6e9ee" letter-spacing="-0.5">Native Windows</text>
+    <text x="69" y="272" font-size="56" font-weight="700" fill="#e6e9ee" letter-spacing="-0.5">Web App Framework</text>
+    <rect x="72" y="300" width="64" height="4" rx="2" fill="#5aa9ff"/>
+    <text x="72" y="346" font-size="24" fill="#e6e9ee">Agent-ready desktop apps for Windows automation.</text>
+    <text x="72" y="380" font-size="21" fill="#9aa4b2">Built by Claude Code and Codex. Wired to them, too.</text>
+    <g font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="17" fill="#9aa4b2">
+      <rect x="72" y="414" width="150" height="34" rx="17" fill="#12301b"/>
+      <text x="147" y="437" text-anchor="middle" fill="#7ee787">47 tests pass</text>
+      <rect x="234" y="414" width="150" height="34" rx="17" fill="#1a1f26" stroke="#2a313b"/>
+      <text x="309" y="437" text-anchor="middle">no install</text>
+      <rect x="396" y="414" width="150" height="34" rx="17" fill="#1a1f26" stroke="#2a313b"/>
+      <text x="471" y="437" text-anchor="middle">no build step</text>
+    </g>
+  </g>
+</svg>

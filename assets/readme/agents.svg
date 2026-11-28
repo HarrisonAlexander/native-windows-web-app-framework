@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Built for agents, in both directions</title>
+  <desc id="desc">Left: coding agents build the app, guided by CLAUDE.md rules, recipes in docs/architecture.md, one self-registering file per feature and 47 HTTP tests. Right: the finished app calls agents through Invoke-NwAiTurn: Claude Code, Codex, Anthropic, OpenAI and OpenRouter.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#5aa9ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="480" rx="24" fill="#111418"/>
+
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+    <!-- left: agents build it -->
+    <g id="build" transform="translate(56 56)">
+      <rect width="400" height="368" rx="16" fill="#1a1f26" stroke="#2a313b" stroke-width="1.5"/>
+      <text x="28" y="48" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#5aa9ff" letter-spacing="1.5">AGENTS BUILD IT</text>
+      <g font-size="20">
+        <rect x="28" y="76" width="344" height="58" rx="10" fill="#111418"/>
+        <text x="48" y="104" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" fill="#e6e9ee">CLAUDE.md</text>
+        <text x="48" y="126" font-size="18" fill="#9aa4b2">the hard rules, loaded every session</text>
+        <rect x="28" y="144" width="344" height="58" rx="10" fill="#111418"/>
+        <text x="48" y="172" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" fill="#e6e9ee">docs/architecture.md</text>
+        <text x="48" y="194" font-size="18" fill="#9aa4b2">a recipe per extension point</text>
+        <rect x="28" y="212" width="344" height="58" rx="10" fill="#111418"/>
+        <text x="48" y="240" fill="#e6e9ee">One file per feature</text>
+        <text x="48" y="262" font-size="18" fill="#9aa4b2">routes, actions, UI scripts self-register</text>
+        <rect x="28" y="280" width="344" height="58" rx="10" fill="#111418"/>
+        <text x="48" y="308" fill="#e6e9ee">47 tests over HTTP</text>
+        <text x="48" y="330" font-size="18" fill="#9aa4b2">an agent checks its own change</text>
+      </g>
+    </g>
+
+    <!-- center: the app -->
+    <g id="app" transform="translate(600 240)">
+      <rect x="-82" y="-82" width="164" height="164" rx="36" fill="#5aa9ff"/>
+      <text x="0" y="34" text-anchor="middle" font-size="104" font-weight="700" fill="#06121f">N</text>
+      <text x="0" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#e6e9ee">your app</text>
+      <text x="0" y="150" text-anchor="middle" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="17" fill="#9aa4b2">PS 5.1 + WebView2</text>
+    </g>
+    <path d="M462 240H500" stroke="#5aa9ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M700 240H738" stroke="#5aa9ff" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <!-- right: apps use agents -->
+    <g id="use" transform="translate(744 56)">
+      <rect width="400" height="368" rx="16" fill="#1a1f26" stroke="#5aa9ff" stroke-width="1.5"/>
+      <text x="28" y="48" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#5aa9ff" letter-spacing="1.5">APPS USE AGENTS</text>
+      <text x="28" y="92" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="20" fill="#e6e9ee">Invoke-NwAiTurn</text>
+      <text x="28" y="118" font-size="18" fill="#9aa4b2">one call, streamed, cancellable</text>
+      <g font-size="20" fill="#e6e9ee">
+        <rect x="28" y="144" width="166" height="48" rx="10" fill="#111418" stroke="#5aa9ff" stroke-width="1.5"/>
+        <text x="111" y="175" text-anchor="middle">Claude Code</text>
+        <rect x="206" y="144" width="166" height="48" rx="10" fill="#111418" stroke="#5aa9ff" stroke-width="1.5"/>
+        <text x="289" y="175" text-anchor="middle">Codex</text>
+        <rect x="28" y="204" width="166" height="48" rx="10" fill="#111418" stroke="#2a313b" stroke-width="1.5"/>
+        <text x="111" y="235" text-anchor="middle">Anthropic</text>
+        <rect x="206" y="204" width="166" height="48" rx="10" fill="#111418" stroke="#2a313b" stroke-width="1.5"/>
+        <text x="289" y="235" text-anchor="middle">OpenAI</text>
+        <rect x="28" y="264" width="166" height="48" rx="10" fill="#111418" stroke="#2a313b" stroke-width="1.5"/>
+        <text x="111" y="295" text-anchor="middle">OpenRouter</text>
+      </g>
+      <text x="206" y="284" font-size="18" fill="#9aa4b2">CLI sign-in or</text>
+      <text x="206" y="306" font-size="18" fill="#9aa4b2">DPAPI-encrypted key</text>
+      <text x="28" y="346" font-size="18" fill="#9aa4b2">tokens and cost reported per reply</text>
+    </g>
+  </g>
+</svg>

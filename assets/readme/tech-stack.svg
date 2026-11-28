@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="616" viewBox="0 0 1200 616" role="img" aria-labelledby="title desc">
+  <title id="title">Tech stack</title>
+  <desc id="desc">Six layers from top to bottom: AI engines (Claude Code, Codex, Anthropic, OpenAI, OpenRouter); the HTML, CSS and JS UI; the WinForms and WebView2 window; the HTTP and server-sent events bridge on 127.0.0.1; the Windows PowerShell 5.1 server; and Windows itself (.NET Framework, DPAPI, processes, WMI).</desc>
+
+  <rect width="1200" height="616" rx="24" fill="#111418"/>
+  <text x="64" y="70" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#5aa9ff" letter-spacing="1.5">TECH STACK · TOP TO BOTTOM</text>
+
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+    <g transform="translate(64 96)">
+      <rect width="1072" height="70" rx="12" fill="#1a1f26" stroke="#5aa9ff" stroke-width="1.5"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#5aa9ff">AGENTS</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">Claude Code · Codex</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">or Anthropic / OpenAI / OpenRouter keys</text>
+    </g>
+    <g transform="translate(64 178)">
+      <rect width="1072" height="70" rx="12" fill="#1a1f26" stroke="#2a313b" stroke-width="1.5"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#9aa4b2">UI</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">HTML · CSS · JS</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">no framework, strict CSP, one file per feature</text>
+    </g>
+    <g transform="translate(64 260)">
+      <rect width="1072" height="70" rx="12" fill="#1a1f26" stroke="#2a313b" stroke-width="1.5"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#9aa4b2">WINDOW</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">WinForms + WebView2</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">own icon, taskbar entry, dark title bar</text>
+    </g>
+    <g transform="translate(64 342)">
+      <rect width="1072" height="70" rx="12" fill="#1a1f26" stroke="#2a313b" stroke-width="1.5"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#9aa4b2">BRIDGE</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">HTTP + SSE on 127.0.0.1</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">launch token, CSRF header, Host check</text>
+    </g>
+    <g transform="translate(64 424)">
+      <rect width="1072" height="70" rx="12" fill="#1a1f26" stroke="#2a313b" stroke-width="1.5"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#9aa4b2">SERVER</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">Windows PowerShell 5.1</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">HttpListener, runspace pool, jobs, settings</text>
+    </g>
+    <g transform="translate(64 506)">
+      <rect width="1072" height="70" rx="12" fill="#0d1014" stroke="#2a313b" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <text x="24" y="43" font-family="Consolas, Cascadia Mono, ui-monospace, Menlo, monospace" font-size="18" fill="#9aa4b2">WINDOWS</text>
+      <text x="176" y="44" font-size="24" font-weight="700" fill="#e6e9ee">.NET Framework · DPAPI</text>
+      <text x="1048" y="44" text-anchor="end" font-size="20" fill="#9aa4b2">processes, registry, WMI, COM, files</text>
+    </g>
+  </g>
+</svg>
